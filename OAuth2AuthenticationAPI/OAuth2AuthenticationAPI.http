@@ -1,0 +1,6 @@
+@OAuth2AuthenticationAPI_HostAddress = http://localhost:5150
+
+GET {{OAuth2AuthenticationAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

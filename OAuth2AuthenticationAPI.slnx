@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/SolutionItems/">
+    <File Path="readme.md" />
+    <File Path="test-oauth2-api.ps1" />
+  </Folder>
+  <Project Path="OAuth2AuthenticationAPI/OAuth2AuthenticationAPI.csproj" />
+</Solution>
